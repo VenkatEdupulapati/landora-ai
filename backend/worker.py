@@ -43,9 +43,10 @@ def run_worker_forever(
         logger.info("Received signal %s — draining active GIS jobs before shutdown.", signum)
         stop_event.set()
 
-    signal.signal(signal.SIGINT, _handle_signal)
-    if hasattr(signal, "SIGTERM"):
-        signal.signal(signal.SIGTERM, _handle_signal)
+    if threading.current_thread() is threading.main_thread():
+        signal.signal(signal.SIGINT, _handle_signal)
+        if hasattr(signal, "SIGTERM"):
+            signal.signal(signal.SIGTERM, _handle_signal)
 
     logger.info(
         "GIS Worker started: id=%s concurrency=%d poll=%.2fs stale_recovery=%ds db=%s",
