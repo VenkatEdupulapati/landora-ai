@@ -1,0 +1,5 @@
+# Optional cloud storage & PostgreSQL/PostGIS dependencies
+# Install alongside requirements.txt when using DATABASE_URL or STORAGE_BACKEND=s3:
+#   pip install -r requirements.txt -r requirements-cloud.txt
+psycopg[binary]>=3.2.0
+boto3>=1.35.0

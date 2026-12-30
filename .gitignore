@@ -1,0 +1,33 @@
+# Python
+backend/.venv/
+__pycache__/
+*.pyc
+*.pyo
+backend/app.db
+backend/app.db-*
+backend/data/*.db
+backend/data/*.db-*
+backend/backups/
+
+# Downloaded & generated geospatial cache
+backend/data/landcover/*
+backend/data/roads/*
+backend/data/buildings/*
+backend/data/water/*
+backend/data/protected/*
+backend/data/historical/*
+backend/data/elevation/*
+backend/data/outputs/*
+backend/data/cache/*
+!backend/data/*/.gitkeep
+
+# Frontend & Environment Secrets
+frontend/node_modules/
+frontend/dist/
+frontend/.env
+frontend/.env.production
+backend/.env
+.env
+.env.*
+!.env.example
+!frontend/.env.example

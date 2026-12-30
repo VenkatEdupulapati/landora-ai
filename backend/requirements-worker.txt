@@ -1,0 +1,3 @@
+# Optional Celery + Redis dependencies for distributed Docker/Linux GIS worker pools
+celery[redis]>=5.4.0
+redis>=5.0.0
